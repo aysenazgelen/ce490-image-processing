@@ -1,0 +1,4 @@
+pipeline,mean_psnr_db,mean_ssim
+pipeline1_arithmetic_mean,24.2329623595885,0.515258596375747
+pipeline2_geometric_mean,24.2162024577497,0.513773716688046
+pipeline3_dct_omp,25.1129858469788,0.63782907502124
