@@ -1,7 +1,7 @@
 function [Y, sigma, avgK] = dct_denoise(I, p, K, stride, C, sigma)
 if nargin < 2 || isempty(p), p = 7; end
 if nargin < 3 || isempty(K), K = 196; end
-if nargin < 4 || isempty(stride), stride = 2; end
+if nargin < 4 || isempty(stride), stride = 1; end
 if nargin < 5 || isempty(C), C = 1.15; end
 
 D = odct_dict(p, K);
